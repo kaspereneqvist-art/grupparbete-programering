@@ -1,2 +1,2 @@
 print("Hello world!")
-print("hottie")
+print("tillbaka efter lovet")
