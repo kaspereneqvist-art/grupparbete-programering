@@ -1,2 +1,5 @@
-print("Hello world!")
-print("tillbaka efter lovet")
+print("Nu kör vi!")
+print("-------------------------------")
+print("Välj ett namn till din karaktär...")
+namn = input("Skriv namnet här: ")
+print(f"Välkommen {namn}")
