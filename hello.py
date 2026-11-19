@@ -1,5 +1,6 @@
-print("Nu kör vi!")
-print("-------------------------------")
-print("Välj ett namn till din karaktär...")
-namn = input("Skriv namnet här: ")
-print(f"Välkommen {namn}")
+import extra
+extra.The_title()
+extra.print_slow()
+extra.start()
+extra.name()
+extra.menu()
