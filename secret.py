@@ -1,4 +1,4 @@
-def balls():
+def secret_1():
     ball = """      
           XXXXXXXXXXX               
         XXX    X    XX              
@@ -24,4 +24,5 @@ X              X    XX            XX
      XXXXX             XX           """
     return print(ball)
 
-
+def secret_2():
+    print("Loser")
