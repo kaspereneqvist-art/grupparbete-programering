@@ -1,6 +1,6 @@
 import extra
-extra.The_title()
+
+extra.the_title()
 extra.start()
 extra.name()
 extra.menu()
-
