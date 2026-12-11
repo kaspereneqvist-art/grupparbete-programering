@@ -158,6 +158,7 @@ def door_value():
             print(f"The door revealed a trap, you loose 1hp \nYou have {player.hp} hp remaining")
             print("=-=-=-=-=-=-=-=-=-=-=-=-=")
             lose()
+            break
         elif random_value >= 5:
             print("Congrats!! You found a chest")
             while True:
